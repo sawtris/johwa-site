@@ -55,7 +55,18 @@ export const episodes: Episode[] = [
       'We cover the hidden cost of "free," why paid plans let you dig deeper without hitting a wall, and why the best AI tool is the one you actually commit to learning. Plus, our co-host Elias explains it all with a restaurant analogy (of course he does).',
     ],
     published: '2026-11-07',
-    playerSrc: 'https://www.buzzsprout.com/2664382/20090006?client_source=small_player&iframe=true',
+    playerSrc: 'https://www.buzzsprout.com/2664382/episodes/20090006-free-vs-paid-ai-mcdonald-s-or-fine-dining?client_source=small_player&iframe=true',
+  },
+  {
+    number: 2,
+    slug: 'episode-2',
+    title: "ChatGPT vs. Claude vs. Gemini: Aren't They All the Same?",
+    description: [
+      "Most people assume ChatGPT, Claude and Gemini are basically the same thing. After using all three for real work, we don't think so. (Quick note: we're sticking to the big three in the West. DeepSeek and the open models out of Asia are a story for another day.)",
+      "Our first guest, AJ Tjaden, joins us to compare notes on where each one shines, from Gemini's images to Claude's connectors to Elias's unshakable loyalty to ChatGPT. Plus, why some of our best results come from starting a job in one tool and finishing it in another.",
+    ],
+    published: '2026-12-14',
+    playerSrc: 'https://www.buzzsprout.com/2664382/episodes/20272800-chatgpt-vs-claude-vs-gemini-aren-t-they-all-the-same?client_source=small_player&iframe=true',
   },
 ];
 
